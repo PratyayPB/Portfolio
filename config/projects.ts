@@ -34,8 +34,8 @@ export const PROJECTS: Project[] = [
       start: "08.2026",
       end: "11.2026",
     },
-    link: "https://elev8-prod.vercel.app/",
-    github: "https://github.com/PratyayPB/elev8-prod",
+    link: "https://elev8-ivory.vercel.app/",
+    github: "https://github.com/PratyayPB/elev8",
     skills: [
       "Next.js 15",
       "React 19",
